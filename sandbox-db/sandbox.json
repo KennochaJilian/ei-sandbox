@@ -1,0 +1,34 @@
+{
+  "weather": [
+    {
+      "id": 1,
+      "date": "2026-03-11",
+      "temperatureC": 12,
+      "summary": "Cool"
+    },
+    {
+      "id": 2,
+      "date": "2026-03-12",
+      "temperatureC": 15,
+      "summary": "Mild"
+    },
+    {
+      "id": 3,
+      "date": "2026-03-13",
+      "temperatureC": 18,
+      "summary": "Warm"
+    },
+    {
+      "id": 4,
+      "date": "2026-03-14",
+      "temperatureC": 10,
+      "summary": "Chilly"
+    },
+    {
+      "id": 5,
+      "date": "2026-03-15",
+      "temperatureC": 7,
+      "summary": "Cold"
+    }
+  ]
+}
